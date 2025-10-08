@@ -3,7 +3,12 @@
 charly = {
     "nombre": "Charly",
     "apellido": "Falco",
-    "edad": 48
+    "edad": 48,
+    "direccion": {
+        "tipo": "Calle",
+        "nombre": "Norte",
+        "numero": 26
+    }
 }
 
 print(f"{charly["nombre"]} {charly["apellido"]}")
@@ -21,6 +26,7 @@ yaml["nombre"] = "YAML"
 
 print(yaml)
 print(json)
+
 toml = {
     **json,
     "edad": 47,
@@ -61,7 +67,6 @@ sugus_al_reves = {sabor: color for color, sabor in
           sugus.items()}
 print(sugus_al_reves)
 
-
 print(sugus.get("negro", "Desconocido"))
 
 
@@ -78,6 +83,7 @@ print(type(telefono))
 a = (1,)
 print(type(a))
 
+
 # Conjuntos
 conjunto1 = {1, 2, 3, 3, 3, 3, 4, 5, 5}
 
@@ -85,7 +91,7 @@ print(conjunto1)
 for i in conjunto1:
     print(i)
 
-conjunto2 = { 3, 4, 6, 7, 8}
+conjunto2 = { 3, 4, 6, 7, 8 }
 
 print(conjunto1.intersection(conjunto2))
 print(conjunto1.difference(conjunto2))

@@ -80,10 +80,13 @@ lista_usuarios = [
         "nombre": "JSON",
         "apellido": "Statham",
         "edad": 55,
-    }
+    },
+    {
+        "nombre": "Jason",
+        "apellido": "Falco",
+        "edad": 48
+    },
 ]
-
-
 
 
 # filtros = {edad: 55, contains: "ta"}
@@ -118,6 +121,9 @@ def filtrar_usuarios(usuarios, **kwargs):
 
 usuarios_filtrados = filtrar_usuarios(lista_usuarios,
                             contiene="at", edad=55)
-
 print(usuarios_filtrados)
 
+
+usuarios_filtrados = filtrar_usuarios(lista_usuarios,
+                                      edad=48)
+print(usuarios_filtrados)

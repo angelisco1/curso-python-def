@@ -32,10 +32,12 @@ print(charly.edad)
 mike = Persona("Mike", "Kozinski", 53, "00000001U")
 mike.cumplir_anyos()
 print(mike.edad)
+# mike.__dni
 print(mike._Persona__dni)
 
 print(mike.dni)
 mike.dni += "88888888P"
+# mike.dni = mike.dni + "88888888P"
 
 print(mike)
 
