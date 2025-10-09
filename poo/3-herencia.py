@@ -35,3 +35,37 @@ class StrSinEspacio(str):
 str1 = StrSinEspacio("    asdasd asd   asd    asdas ")
 print(str1)
 
+
+# Herencia múltiple
+class Animal:
+    def __init__(self, nombre):
+        self.nombre = nombre
+
+class Ave(Animal):
+    def __init__(self, nombre):
+        super().__init__(nombre)
+
+class Pato(Ave):
+    def __init__(self, nombre):
+        super().__init__(nombre)
+        self.skills = {
+            "volador": AnimalVolador(),
+            "nadador": AnimalNadador()
+        }
+
+
+class AnimalVolador:
+    def volar(self):
+        print("Puedo volar...")
+
+class AnimalNadador:
+    def nadar(self):
+        print("Puedo nadar...")
+
+
+willix = Pato("Willix")
+willix.skills["volador"].volar()
+
+
+
+
