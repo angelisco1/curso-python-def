@@ -1,0 +1,96 @@
+INFO:root:Ha ido bien
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+INFO:root:Ha ido bien
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+2025-10-10 11:00:06,073: Bla bla bla...
+INFO:logger1:Bla bla bla...
+2025-10-10 11:00:06,073: Ha ocurrido un error
+ERROR:logger1:Ha ocurrido un error
+INFO:root:Ha ido bien
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+INFO:logger1:Bla bla bla...
+ERROR:logger1:Ha ocurrido un error
+INFO:root:Ha ido bien
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+INFO:logger1:Bla bla bla...
+ERROR:logger1:Ha ocurrido un error
+INFO:root:Ha ido bien
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+INFO:logger1:Bla bla bla...
+ERROR:logger1:Ha ocurrido un error
+INFO:root:Ha ido bien
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+INFO:logger1:Bla bla bla...
+ERROR:logger1:Ha ocurrido un error
+INFO:root:Ha ido bien
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+INFO:logger1:Bla bla bla...
+ERROR:logger1:Ha ocurrido un error
+INFO:root:Ha ido bien
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+INFO:logger1:Bla bla bla...
+ERROR:logger1:Ha ocurrido un error
+INFO:root:Ha ido bien
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+INFO:logger1:Bla bla bla...
+ERROR:logger1:Ha ocurrido un error
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+ERROR:logger1:Ha ocurrido un error
+INFO:root:Ha ido bien
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+INFO:logger1:Bla bla bla...
+ERROR:logger1:Ha ocurrido un error
+INFO:root:Ha ido bien
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+INFO:logger1:Bla bla bla...
+ERROR:logger1:Ha ocurrido un error
+INFO:root:Ha ido bien
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+INFO:logger1:Bla bla bla...
+ERROR:logger1:Ha ocurrido un error
+INFO:root:Ha ido bien
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+INFO:logger1:Bla bla bla...
+ERROR:logger1:Ha ocurrido un error
+INFO:root:Ha ido bien
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+INFO:logger1:Bla bla bla...
+ERROR:logger1:Ha ocurrido un error
+DEBUG:root:Datos: ...
+INFO:root:Ha ido bien
+WARNING:root:Cuidado!!!
+ERROR:root:Ha ocurrido un error
+CRITICAL:root:Ha explotado todo
+INFO:logger1:Bla bla bla...
+DEBUG:logger1:Datos: ...
+ERROR:logger1:Ha ocurrido un error

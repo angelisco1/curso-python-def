@@ -1,4 +1,4 @@
-# - main.py
+# - test_validar_password.py
 # - constantes.py
 # - mis_utils
 #     -- traductor.py

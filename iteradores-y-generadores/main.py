@@ -83,3 +83,35 @@ for letra in l2.lista:
 for letra in letras_it:
     print(letra)
 
+# Generadores
+def contar_hasta(num):
+    n = 0
+    # while n <= num:
+    while True:
+        yield n
+        n += 1
+
+contador = contar_hasta(3)
+print(contador)
+print(next(contador))
+print(next(contador))
+
+for i in contador:
+    if i == 20:
+        break
+    print(i)
+
+def leer_lineas():
+    with open("files/apple_store.csv", "r", encoding="utf-8") as file:
+        while linea := file.readline():
+            yield linea
+
+def buscar_app(nombre):
+    generador = leer_lineas()
+    for linea in generador:
+        if nombre in linea:
+            print("Lo hemos encontrado: ", linea)
+            break
+        print("Buscando...")
+
+buscar_app("Bank of America - Mobile Banking")
